@@ -497,7 +497,7 @@ if (
             first:
                 "Numbers 6:22–27",
             psalm:
-                "Psalm 67(68):2–3, 5, 6, 8",
+                "Psalm 66(67):2–3, 5, 6, 8",
             second:
                 "Galatians 4:4–7",
             gospel:
