@@ -1172,3 +1172,251 @@ body.calendar-page .header nav a[href="calendar.html"]::after {
 .calendar-day:hover {
     background: #f7f0df;
 }
+
+/* ==============================
+   CALENDAR DAILY INFORMATION
+   ============================== */
+
+.calendar-navigation {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+.calendar-navigation button {
+    background: transparent;
+    border: 1px solid #8b2525;
+    color: #8b2525;
+    padding: 9px 16px;
+    font-family: Georgia, "Times New Roman", serif;
+    cursor: pointer;
+}
+
+.calendar-navigation button:hover {
+    background: #8b2525;
+    color: white;
+}
+
+.calendar-day {
+    position: relative;
+    cursor: pointer;
+}
+
+.calendar-celebration {
+    margin-top: 5px;
+    color: #8b2525 !important;
+    font-size: 10px !important;
+    line-height: 1.35 !important;
+}
+
+.calendar-day::before {
+    content: "";
+    display: block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-bottom: 5px;
+}
+
+.calendar-day.color-violet::before {
+    background: #6f4a8e;
+}
+
+.calendar-day.color-white::before {
+    background: #fffdf7;
+    border: 1px solid #b9b1a5;
+}
+
+.calendar-day.color-red::before {
+    background: #9b2929;
+}
+
+.calendar-day.color-green::before {
+    background: #5b7d45;
+}
+
+.calendar-day.color-rose::before {
+    background: #c1818d;
+}
+
+.calendar-day.today::before {
+    box-shadow: 0 0 0 3px #d5a84b;
+}
+
+.calendar-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 500;
+}
+
+.calendar-modal.is-open {
+    display: flex;
+}
+
+.calendar-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(35, 20, 16, 0.58);
+}
+
+.calendar-dialog {
+    position: relative;
+    width: min(560px, 100%);
+    background: #f7f3ea;
+    border-top: 4px solid #d5a84b;
+    padding: 38px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.22);
+}
+
+.calendar-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    border: none;
+    background: transparent;
+    color: #6b1515;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.calendar-modal-label {
+    color: #8b2525;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.calendar-dialog h2 {
+    font-size: 32px;
+    font-weight: normal;
+    text-align: left;
+    margin: 8px 0 4px;
+}
+
+.calendar-info-date {
+    color: #666;
+    font-size: 15px;
+}
+
+.calendar-info-divider {
+    width: 45px;
+    height: 1px;
+    background: #d5a84b;
+    margin: 22px 0;
+}
+
+.calendar-info-row {
+    display: grid;
+    grid-template-columns: 145px 1fr;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid #e5dfd3;
+    font-size: 15px;
+}
+
+.calendar-info-heading {
+    color: #8b2525;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.calendar-color-value {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.liturgical-color-swatch {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid #b9b1a5;
+}
+
+.liturgical-color-swatch.violet {
+    background: #6f4a8e;
+}
+
+.liturgical-color-swatch.white {
+    background: #fffdf7;
+}
+
+.liturgical-color-swatch.red {
+    background: #9b2929;
+}
+
+.liturgical-color-swatch.green {
+    background: #5b7d45;
+}
+
+.liturgical-color-swatch.rose {
+    background: #c1818d;
+}
+
+.calendar-modal-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.calendar-mass-button,
+.calendar-cancel-button {
+    padding: 11px 19px;
+    border-radius: 2px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.calendar-mass-button {
+    background: #8b2525;
+    color: white;
+    border: 1px solid #8b2525;
+}
+
+.calendar-cancel-button {
+    background: transparent;
+    color: #8b2525;
+    border: 1px solid #8b2525;
+}
+
+.calendar-mass-button:hover,
+.calendar-cancel-button:hover {
+    background: #6b1515;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .calendar-day {
+        min-height: 125px;
+        padding: 8px 5px;
+    }
+
+    .calendar-celebration {
+        font-size: 9px !important;
+    }
+
+    .calendar-dialog {
+        padding: 30px 22px;
+    }
+
+    .calendar-dialog h2 {
+        font-size: 27px;
+    }
+
+    .calendar-info-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+}
