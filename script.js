@@ -153,6 +153,100 @@ if (liturgicalDay) {
         "2026-12-31":
             "7th Day within the Octave of Christmas"
 
+,
+
+        "2027-01-01":
+            "Mary, the Holy Mother of God — Solemnity",
+
+        "2027-01-02":
+            "Saints Basil the Great and Gregory Nazianzen, Bishops, Doctors",
+
+        "2027-01-03":
+            "The Epiphany of the Lord — Solemnity",
+
+        "2027-01-04":
+            "Monday after Epiphany Sunday",
+
+        "2027-01-05":
+            "Tuesday after Epiphany Sunday",
+
+        "2027-01-06":
+            "Wednesday after Epiphany Sunday",
+
+        "2027-01-07":
+            "Thursday after Epiphany Sunday — or Saint Raymond of Penyafort",
+
+        "2027-01-08":
+            "Friday after Epiphany Sunday",
+
+        "2027-01-09":
+            "Saturday after Epiphany Sunday",
+
+        "2027-01-10":
+            "The Baptism of the Lord — Feast",
+
+        "2027-01-11":
+            "Monday of the 1st Week in Ordinary Time",
+
+        "2027-01-12":
+            "Tuesday of the 1st Week in Ordinary Time",
+
+        "2027-01-13":
+            "Wednesday of the 1st Week in Ordinary Time — or Saint Hilary",
+
+        "2027-01-14":
+            "Thursday of the 1st Week in Ordinary Time",
+
+        "2027-01-15":
+            "Friday of the 1st Week in Ordinary Time",
+
+        "2027-01-16":
+            "Saturday of the 1st Week in Ordinary Time",
+
+        "2027-01-17":
+            "2nd Sunday in Ordinary Time",
+
+        "2027-01-18":
+            "Monday of the 2nd Week in Ordinary Time",
+
+        "2027-01-19":
+            "Tuesday of the 2nd Week in Ordinary Time",
+
+        "2027-01-20":
+            "Blessed Cyprian Michael Iwene Tansi, Priest — Feast",
+
+        "2027-01-21":
+            "Saint Agnes, Virgin, Martyr",
+
+        "2027-01-22":
+            "Friday of the 2nd Week in Ordinary Time — or Saint Vincent",
+
+        "2027-01-23":
+            "Saturday of the 2nd Week in Ordinary Time",
+
+        "2027-01-24":
+            "3rd Sunday in Ordinary Time — Sunday of the Word of God",
+
+        "2027-01-25":
+            "The Conversion of Saint Paul, Apostle — Feast",
+
+        "2027-01-26":
+            "Saints Timothy and Titus, Bishops",
+
+        "2027-01-27":
+            "Wednesday of the 3rd Week in Ordinary Time",
+
+        "2027-01-28":
+            "Saint Thomas Aquinas, Priest, Doctor",
+
+        "2027-01-29":
+            "Friday of the 3rd Week in Ordinary Time",
+
+        "2027-01-30":
+            "Saturday of the 3rd Week in Ordinary Time",
+
+        "2027-01-31":
+            "4th Sunday in Ordinary Time"
     };
 
 
@@ -397,6 +491,299 @@ if (
             first: "1 John 2:18–21",
             psalm: "Psalm 95(96):1–2, 11–12, 13",
             gospel: "John 1:1–18"
+        }
+
+
+
+        "2027-01-01": {
+            first:
+                "Numbers 6:22–27",
+            psalm:
+                "Psalm 67(68):2–3, 5, 6, 8",
+            second:
+                "Galatians 4:4–7",
+            gospel:
+                "Luke 2:16–21"
+        },
+
+        "2027-01-02": {
+            first:
+                "1 John 2:22–28",
+            psalm:
+                "Psalm 97(98):1, 2–3ab, 3cd–4",
+            gospel:
+                "John 1:19–28"
+        },
+
+        "2027-01-03": {
+            first:
+                "Isaiah 60:1–6",
+            psalm:
+                "Psalm 71(72):1–2, 7–8, 10–11, 12–13",
+            second:
+                "Ephesians 3:2–3a, 5–6",
+            gospel:
+                "Matthew 2:1–12"
+        },
+
+        "2027-01-04": {
+            first:
+                "1 John 3:22—4:6",
+            psalm:
+                "Psalm 2:7bc–8, 10–11",
+            gospel:
+                "Matthew 4:12–17, 23–25"
+        },
+
+        "2027-01-05": {
+            first:
+                "1 John 4:7–10",
+            psalm:
+                "Psalm 71(72):1–2, 3–4, 7–8",
+            gospel:
+                "Mark 6:34–44"
+        },
+
+        "2027-01-06": {
+            first:
+                "1 John 4:11–18",
+            psalm:
+                "Psalm 71(72):1–2, 10, 12–13",
+            gospel:
+                "Mark 6:45–52"
+        },
+
+        "2027-01-07": {
+            first:
+                "1 John 4:19—5:4",
+            psalm:
+                "Psalm 71(72):1–2, 14–15bc, 17",
+            gospel:
+                "Luke 4:14–22"
+        },
+
+        "2027-01-08": {
+            first:
+                "1 John 5:5–13",
+            psalm:
+                "Psalm 147:12–13, 14–15, 19–20",
+            gospel:
+                "Luke 5:12–16"
+        },
+
+        "2027-01-09": {
+            first:
+                "1 John 5:14–21",
+            psalm:
+                "Psalm 149:1–2, 3–4, 5–6a, 9b",
+            gospel:
+                "John 3:22–30"
+        },
+
+        "2027-01-10": {
+            first:
+                "Isaiah 55:1–11",
+            psalm:
+                "Isaiah 12:2–3, 4bcd, 5–6",
+            second:
+                "1 John 5:1–9",
+            gospel:
+                "Mark 1:7–11"
+        },
+
+        "2027-01-11": {
+            first:
+                "Hebrews 1:1–6",
+            psalm:
+                "Psalm 96(97):1 and 2b, 6 and 7c, 9",
+            gospel:
+                "Mark 1:14–20"
+        },
+
+        "2027-01-12": {
+            first:
+                "Hebrews 2:5–12",
+            psalm:
+                "Psalm 8:2ab and 5, 6–7, 8–9",
+            gospel:
+                "Mark 1:21–28"
+        },
+
+        "2027-01-13": {
+            first:
+                "Hebrews 2:14–18",
+            psalm:
+                "Psalm 104(105):1–2, 3–4, 6–7, 8–9",
+            gospel:
+                "Mark 1:29–39"
+        },
+
+        "2027-01-14": {
+            first:
+                "Hebrews 3:7–14",
+            psalm:
+                "Psalm 94(95):6–7c, 8–9, 10–11",
+            gospel:
+                "Mark 1:40–45"
+        },
+
+        "2027-01-15": {
+            first:
+                "Hebrews 4:1–5, 11",
+            psalm:
+                "Psalm 77(78):3 and 4bc, 6c–7, 8",
+            gospel:
+                "Mark 2:1–12"
+        },
+
+        "2027-01-16": {
+            first:
+                "Hebrews 4:12–16",
+            psalm:
+                "Psalm 18(19):8, 9, 10, 15",
+            gospel:
+                "Mark 2:13–17"
+        },
+
+        "2027-01-17": {
+            first:
+                "1 Samuel 3:3b–10, 19",
+            psalm:
+                "Psalm 39(40):2, 4ab, 7–8a, 8b–9, 10",
+            second:
+                "1 Corinthians 6:13c–15a, 17–20",
+            gospel:
+                "John 1:35–42"
+        },
+
+        "2027-01-18": {
+            first:
+                "Hebrews 5:1–10",
+            psalm:
+                "Psalm 109(110):1, 2, 3, 4",
+            gospel:
+                "Mark 2:18–22"
+        },
+
+        "2027-01-19": {
+            first:
+                "Hebrews 6:10–20",
+            psalm:
+                "Psalm 110(111):1–2, 4–5, 9 and 10c",
+            gospel:
+                "Mark 2:23–28"
+        },
+
+        "2027-01-20": {
+            first:
+                "Philippians 2:1–11",
+            psalm:
+                "Isaiah 12:2–6",
+            gospel:
+                "Matthew 13:44–45"
+        },
+
+        "2027-01-21": {
+            first:
+                "Hebrews 7:25—8:6",
+            psalm:
+                "Psalm 39(40):7–8a, 8b–9, 10, 17",
+            gospel:
+                "Mark 3:7–12"
+        },
+
+        "2027-01-22": {
+            first:
+                "Hebrews 8:6–13",
+            psalm:
+                "Psalm 84(85):8 and 10, 11–12, 13–14",
+            gospel:
+                "Mark 3:13–19"
+        },
+
+        "2027-01-23": {
+            first:
+                "Hebrews 9:2–3, 11–14",
+            psalm:
+                "Psalm 46(47):2–3, 6–7, 8–9",
+            gospel:
+                "Mark 3:20–21"
+        },
+
+        "2027-01-24": {
+            first:
+                "Jonah 3:1–5, 10",
+            psalm:
+                "Psalm 24(25):4–5, 6–7, 8–9",
+            second:
+                "1 Corinthians 7:29–31",
+            gospel:
+                "Mark 1:14–20"
+        },
+
+        "2027-01-25": {
+            first:
+                "Acts 22:3–16",
+            psalm:
+                "Psalm 116(117):1bc, 2",
+            gospel:
+                "Mark 16:15–18"
+        },
+
+        "2027-01-26": {
+            first:
+                "2 Timothy 1:1–8",
+            psalm:
+                "Psalm 95(96):1–2a, 2b–3, 7–8a, 10",
+            gospel:
+                "Mark 3:31–35"
+        },
+
+        "2027-01-27": {
+            first:
+                "Hebrews 10:11–18",
+            psalm:
+                "Psalm 109(110):1, 2, 3, 4",
+            gospel:
+                "Mark 4:1–20"
+        },
+
+        "2027-01-28": {
+            first:
+                "Hebrews 10:19–25",
+            psalm:
+                "Psalm 23(24):1–2, 3–4ab, 5–6",
+            gospel:
+                "Mark 4:21–25"
+        },
+
+        "2027-01-29": {
+            first:
+                "Hebrews 10:32–39",
+            psalm:
+                "Psalm 36(37):3–4, 5–6, 23–24, 39–40",
+            gospel:
+                "Mark 4:26–34"
+        },
+
+        "2027-01-30": {
+            first:
+                "Hebrews 11:1–2, 8–19",
+            psalm:
+                "Luke 1:69–72, 73–75",
+            gospel:
+                "Mark 4:35–41"
+        },
+
+        "2027-01-31": {
+            first:
+                "Deuteronomy 18:15–20",
+            psalm:
+                "Psalm 94(95):1–2, 6–7, 8–9",
+            second:
+                "1 Corinthians 7:32–35",
+            gospel:
+                "Mark 1:21–28"
         }
 
     };
