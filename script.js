@@ -207,250 +207,196 @@ if (
 
     const readings = {
 
-        "2026-12-15": {
-
-            first:
-                "Zephaniah 3:1–2, 9–13",
-
-            psalm:
-                "Psalm 34",
-
-            gospel:
-                "Matthew 21:28–32"
-
+        "2026-12-01": {
+            first: "Isaiah 11:1–10",
+            psalm: "Psalm 71(72):1–2, 7–8, 12–13, 17",
+            gospel: "Luke 10:21–24"
         },
 
+        "2026-12-02": {
+            first: "Isaiah 25:6–10",
+            psalm: "Psalm 22(23)",
+            gospel: "Matthew 15:29–37"
+        },
+
+        "2026-12-03": {
+            first: "Isaiah 26:1–6",
+            psalm: "Psalm 117(118):1, 8–9, 19–21, 25–27",
+            gospel: "Matthew 7:21, 24–27"
+        },
+
+        "2026-12-04": {
+            first: "Isaiah 29:17–24",
+            psalm: "Psalm 26(27):1, 4, 13–14",
+            gospel: "Matthew 9:27–31"
+        },
+
+        "2026-12-05": {
+            first: "Isaiah 30:19–21, 23–26",
+            psalm: "Psalm 146(147):1–6",
+            gospel: "Matthew 9:35–10:1, 5–8"
+        },
+
+        "2026-12-06": {
+            first: "Isaiah 40:1–5, 9–11",
+            psalm: "Psalm 84(85):9–14",
+            second: "2 Peter 3:8–14",
+            gospel: "Mark 1:1–8"
+        },
+
+        "2026-12-07": {
+            first: "Isaiah 35:1–10",
+            psalm: "Psalm 84(85):9–14",
+            gospel: "Luke 5:17–26"
+        },
+
+        "2026-12-08": {
+            first: "Genesis 3:9–15, 20",
+            psalm: "Psalm 97(98):1–4",
+            second: "Ephesians 1:3–6, 11–12",
+            gospel: "Luke 1:26–38"
+        },
+
+        "2026-12-09": {
+            first: "Isaiah 40:25–31",
+            psalm: "Psalm 102(103):1–4, 8, 10",
+            gospel: "Matthew 11:28–30"
+        },
+
+        "2026-12-10": {
+            first: "Isaiah 41:13–20",
+            psalm: "Psalm 144(145):1, 9–13a",
+            gospel: "Matthew 11:11–15"
+        },
+
+        "2026-12-11": {
+            first: "Isaiah 48:17–19",
+            psalm: "Psalm 1:1–4, 6",
+            gospel: "Matthew 11:16–19"
+        },
+
+        "2026-12-12": {
+            first: "Ecclesiasticus 48:1–4, 9–12",
+            psalm: "Psalm 79(80):2–3, 15–16, 18–19",
+            gospel: "Matthew 17:10–13"
+        },
+
+        "2026-12-13": {
+            first: "Isaiah 61:1–2, 10–11",
+            psalm: "Luke 1:46–50, 53–54",
+            second: "1 Thessalonians 5:16–24",
+            gospel: "John 1:6–8, 19–28"
+        },
+
+        "2026-12-14": {
+            first: "Numbers 24:2–7, 15–17",
+            psalm: "Psalm 24(25):4–6, 7a–9",
+            gospel: "Matthew 21:23–27"
+        },
+
+        "2026-12-15": {
+            first: "Zephaniah 3:1–2, 9–13",
+            psalm: "Psalm 33(34):2–3, 6–7, 16, 18–19, 23",
+            gospel: "Matthew 21:28–32"
+        },
 
         "2026-12-16": {
-
-            first:
-                "Isaiah 45:6–8, 18, 21–25",
-
-            psalm:
-                "Psalm 85",
-
-            gospel:
-                "Luke 7:18–23"
-
+            first: "Isaiah 45:6–8, 18, 21–25",
+            psalm: "Psalm 84(85)",
+            gospel: "Luke 7:18–23"
         },
-
 
         "2026-12-17": {
-
-            first:
-                "Genesis 49:2, 8–10",
-
-            psalm:
-                "Psalm 72",
-
-            gospel:
-                "Matthew 1:1–17"
-
+            first: "Genesis 49:2, 8–10",
+            psalm: "Psalm 71(72):1–4, 7–8, 17",
+            gospel: "Matthew 1:1–17"
         },
-
 
         "2026-12-18": {
-
-            first:
-                "Jeremiah 23:5–8",
-
-            psalm:
-                "Psalm 72",
-
-            gospel:
-                "Matthew 1:18–24"
-
+            first: "Jeremiah 23:5–8",
+            psalm: "Psalm 71(72):1–2, 12–13, 18–19",
+            gospel: "Matthew 1:18–24"
         },
-
 
         "2026-12-19": {
-
-            first:
-                "Judges 13:2–7, 24–25",
-
-            psalm:
-                "Psalm 71",
-
-            gospel:
-                "Luke 1:5–25"
-
+            first: "Judges 13:2–7, 24–25",
+            psalm: "Psalm 70(71):3–6, 16–17",
+            gospel: "Luke 1:5–25"
         },
-
 
         "2026-12-20": {
-
-            first:
-                "Isaiah 7:10–14",
-
-            psalm:
-                "Psalm 24",
-
-            second:
-                "Romans 1:1–7",
-
-            gospel:
-                "Matthew 1:18–24"
-
+            first: "2 Samuel 7:1–5, 8–12, 14, 16",
+            psalm: "Psalm 88(89):2–5, 27, 29",
+            second: "Romans 16:25–27",
+            gospel: "Luke 1:26–38"
         },
-
 
         "2026-12-21": {
-
-            first:
-                "Song of Songs 2:8–14",
-
-            psalm:
-                "Psalm 33",
-
-            gospel:
-                "Luke 1:39–45"
-
+            first: "Song of Songs 2:8–14",
+            psalm: "Psalm 32(33):2–3, 11–12, 20–21",
+            gospel: "Luke 1:39–45"
         },
-
 
         "2026-12-22": {
-
-            first:
-                "1 Samuel 1:24–28",
-
-            psalm:
-                "1 Samuel 2:1, 4–8",
-
-            gospel:
-                "Luke 1:46–56"
-
+            first: "1 Samuel 1:24–28",
+            psalm: "1 Samuel 2:1, 4–8",
+            gospel: "Luke 1:46–56"
         },
-
 
         "2026-12-23": {
-
-            first:
-                "Malachi 3:1–4, 23–24",
-
-            psalm:
-                "Psalm 25",
-
-            gospel:
-                "Luke 1:57–66"
-
+            first: "Malachi 3:1–4, 23–24",
+            psalm: "Psalm 24(25):4–5, 8–9, 10, 14",
+            gospel: "Luke 1:57–66"
         },
-
 
         "2026-12-24": {
-
-            first:
-                "2 Samuel 7:1–5, 8–12, 14, 16",
-
-            psalm:
-                "Psalm 89",
-
-            gospel:
-                "Luke 1:67–79"
-
+            first: "2 Samuel 7:1–5, 8–12, 14, 16",
+            psalm: "Psalm 88(89):2–5, 27, 29",
+            gospel: "Luke 1:67–79"
         },
-
 
         "2026-12-25": {
-
-            first:
-                "Isaiah 52:7–10",
-
-            psalm:
-                "Psalm 98",
-
-            second:
-                "Hebrews 1:1–6",
-
-            gospel:
-                "John 1:1–18"
-
+            first: "Isaiah 52:7–10",
+            psalm: "Psalm 97(98):1, 2–3b, 3c–4, 5–6",
+            second: "Hebrews 1:1–6",
+            gospel: "John 1:1–18"
         },
-
 
         "2026-12-26": {
-
-            first:
-                "Acts 6:8–10; 7:54–59",
-
-            psalm:
-                "Psalm 31",
-
-            gospel:
-                "Matthew 10:17–22"
-
+            first: "Acts 6:8–10; 7:54–59",
+            psalm: "Psalm 30(31):3cd–4, 6, 8ab, 16bc, 17",
+            gospel: "Matthew 10:17–22"
         },
-
 
         "2026-12-27": {
-
-            first:
-                "Sirach 3:2–6, 12–14",
-
-            psalm:
-                "Psalm 128",
-
-            second:
-                "Colossians 3:12–21",
-
-            gospel:
-                "Matthew 2:13–15, 19–23"
-
+            first: "Sirach 3:2–6, 12–14",
+            psalm: "Psalm 127(128):1–5",
+            second: "Colossians 3:12–21",
+            gospel: "Matthew 2:13–15, 19–23"
         },
-
 
         "2026-12-28": {
-
-            first:
-                "1 John 1:5—2:2",
-
-            psalm:
-                "Psalm 124",
-
-            gospel:
-                "Matthew 2:13–18"
-
+            first: "1 John 1:5—2:2",
+            psalm: "Psalm 123(124):2–3, 4–5, 7b–8",
+            gospel: "Matthew 2:13–18"
         },
-
 
         "2026-12-29": {
-
-            first:
-                "1 John 2:3–11",
-
-            psalm:
-                "Psalm 96",
-
-            gospel:
-                "Luke 2:22–35"
-
+            first: "1 John 2:3–11",
+            psalm: "Psalm 95(96):1–2a, 2b–3, 5b–6",
+            gospel: "Luke 2:22–35"
         },
-
 
         "2026-12-30": {
-
-            first:
-                "1 John 2:12–17",
-
-            psalm:
-                "Psalm 96",
-
-            gospel:
-                "Luke 2:36–40"
-
+            first: "1 John 2:12–17",
+            psalm: "Psalm 95(96):7–8a, 8b–9, 10",
+            gospel: "Luke 2:36–40"
         },
 
-
         "2026-12-31": {
-
-            first:
-                "1 John 2:18–21",
-
-            psalm:
-                "Psalm 96",
-
-            gospel:
-                "John 1:1–18"
-
+            first: "1 John 2:18–21",
+            psalm: "Psalm 95(96):1–2, 11–12, 13",
+            gospel: "John 1:1–18"
         }
 
     };
