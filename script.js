@@ -151,9 +151,7 @@ if (liturgicalDay) {
             "6th Day within the Octave of Christmas",
 
         "2026-12-31":
-            "7th Day within the Octave of Christmas"
-
-,
+            "7th Day within the Octave of Christmas",
 
         "2027-01-01":
             "Mary, the Holy Mother of God — Solemnity",
