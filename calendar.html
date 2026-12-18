@@ -87,8 +87,9 @@
             </div>
 
 
-            <div class="season-badge">
-                Advent
+            <div class="calendar-navigation">
+                <button type="button" id="prevMonth">‹ Previous</button>
+                <button type="button" id="nextMonth">Next ›</button>
             </div>
 
         </div>
@@ -101,6 +102,58 @@
     </section>
 
 
+
+    <!-- DAILY LITURGICAL INFORMATION -->
+    <div class="calendar-modal" id="calendarInfoModal" aria-hidden="true">
+        <div class="calendar-modal-backdrop"></div>
+
+        <div class="calendar-dialog"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="calendarInfoTitle">
+
+            <button type="button"
+                    class="calendar-modal-close"
+                    id="calendarModalClose"
+                    aria-label="Close">×</button>
+
+            <p class="calendar-modal-label">LITURGICAL INFORMATION</p>
+
+            <h2 id="calendarInfoTitle">Celebration of the Day</h2>
+
+            <div class="calendar-info-date" id="calendarInfoDate"></div>
+
+            <div class="calendar-info-divider"></div>
+
+            <div class="calendar-info-row">
+                <span class="calendar-info-heading">Celebration</span>
+                <span id="calendarInfoCelebration"></span>
+            </div>
+
+            <div class="calendar-info-row">
+                <span class="calendar-info-heading">Season</span>
+                <span id="calendarInfoSeason"></span>
+            </div>
+
+            <div class="calendar-info-row">
+                <span class="calendar-info-heading">Liturgical Colour</span>
+                <span class="calendar-color-value">
+                    <span id="calendarColorSwatch" class="liturgical-color-swatch"></span>
+                    <span id="calendarInfoColor"></span>
+                </span>
+            </div>
+
+            <div class="calendar-modal-actions">
+                <a id="calendarMassLink"
+                   class="calendar-mass-button"
+                   href="mass.html">Open Daily Mass</a>
+
+                <button type="button"
+                        id="calendarModalCancel"
+                        class="calendar-cancel-button">Cancel</button>
+            </div>
+        </div>
+    </div>
 
     <!-- LITURGICAL INFORMATION -->
 
