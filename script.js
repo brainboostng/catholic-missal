@@ -524,139 +524,232 @@ if (gospelReference) {
 
 
 /* =========================================
-   DECEMBER 2026 CALENDAR
+   LITURGICAL CALENDAR + DAILY INFORMATION
 ========================================= */
 
-const calendarGrid =
-    document.querySelector("#calendarGrid");
+const calendarGrid = document.querySelector("#calendarGrid");
+const prevBtn = document.querySelector("#prevMonth");
+const nextBtn = document.querySelector("#nextMonth");
+const calendarHeading = document.querySelector(".calendar-heading h2");
+
+const calendarModal = document.querySelector("#calendarInfoModal");
+const calendarInfoDate = document.querySelector("#calendarInfoDate");
+const calendarInfoCelebration = document.querySelector("#calendarInfoCelebration");
+const calendarInfoSeason = document.querySelector("#calendarInfoSeason");
+const calendarInfoColor = document.querySelector("#calendarInfoColor");
+const calendarColorSwatch = document.querySelector("#calendarColorSwatch");
+const calendarMassLink = document.querySelector("#calendarMassLink");
+const calendarModalCancel = document.querySelector("#calendarModalCancel");
+const calendarModalClose = document.querySelector("#calendarModalClose");
+
+const calendarCelebrations = {"2026-12-01":["Tuesday of the 1st week of Advent","Advent","Violet","violet"],"2026-12-02":["Wednesday of the 1st week of Advent","Advent","Violet","violet"],"2026-12-03":["Saint Francis Xavier, Priest","Advent","White","white"],"2026-12-04":["Friday of the 1st week of Advent","Advent","Violet","violet"],"2026-12-05":["Saturday of the 1st week of Advent","Advent","Violet","violet"],"2026-12-06":["2nd Sunday of Advent","Advent","Violet","violet"],"2026-12-07":["Saint Ambrose, Bishop, Doctor","Advent","White","white"],"2026-12-08":["The Immaculate Conception of the Blessed Virgin Mary","Advent","White","white"],"2026-12-09":["Wednesday of the 2nd week of Advent","Advent","Violet","violet"],"2026-12-10":["Thursday of the 2nd week of Advent","Advent","Violet","violet"],"2026-12-11":["Friday of the 2nd week of Advent","Advent","Violet","violet"],"2026-12-12":["Saturday of the 2nd week of Advent","Advent","Violet","violet"],"2026-12-13":["3rd Sunday of Advent","Advent","Rose","rose"],"2026-12-14":["Saint John of the Cross, Priest, Doctor","Advent","White","white"],"2026-12-15":["Tuesday of the 3rd week of Advent","Advent","Violet","violet"],"2026-12-16":["Wednesday of the 3rd week of Advent","Advent","Violet","violet"],"2026-12-17":["17 December","Advent","Violet","violet"],"2026-12-18":["18 December","Advent","Violet","violet"],"2026-12-19":["19 December","Advent","Violet","violet"],"2026-12-20":["4th Sunday of Advent","Advent","Violet","violet"],"2026-12-21":["21 December — commemoration of Saint Peter Canisius","Advent","Violet","violet"],"2026-12-22":["22 December","Advent","Violet","violet"],"2026-12-23":["23 December — commemoration of Saint John of Kęty","Advent","Violet","violet"],"2026-12-24":["24 December","Advent","Violet","violet"],"2026-12-25":["Christmas Day — Solemnity","Christmas Season","White / Gold","white"],"2026-12-26":["Saint Stephen, the First Martyr","Christmas Season","Red","red"],"2026-12-27":["The Holy Family","Christmas Season","White","white"],"2026-12-28":["The Holy Innocents, Martyrs","Christmas Season","Red","red"],"2026-12-29":["5th day within the Octave of Christmas","Christmas Season","White","white"],"2026-12-30":["6th day within the Octave of Christmas","Christmas Season","White","white"],"2026-12-31":["7th day within the Octave of Christmas","Christmas Season","White","white"],"2027-01-01":["Mary, the Holy Mother of God — Solemnity","Christmas Season","White","white"],"2027-01-02":["Saints Basil the Great and Gregory Nazianzen, Bishops, Doctors","Christmas Season","White","white"],"2027-01-03":["The Epiphany of the Lord — Solemnity","Christmas Season","White","white"],"2027-01-04":["Monday after Epiphany Sunday","Christmas Season","White","white"],"2027-01-05":["Tuesday after Epiphany Sunday","Christmas Season","White","white"],"2027-01-06":["Wednesday after Epiphany Sunday","Christmas Season","White","white"],"2027-01-07":["Thursday after Epiphany Sunday","Christmas Season","White","white"],"2027-01-08":["Friday after Epiphany Sunday","Christmas Season","White","white"],"2027-01-09":["Saturday after Epiphany Sunday","Christmas Season","White","white"],"2027-01-10":["The Baptism of the Lord — Feast","Christmas Season","White","white"],"2027-01-11":["Monday of week 1 in Ordinary Time","Ordinary Time","Green","green"],"2027-01-12":["Tuesday of week 1 in Ordinary Time","Ordinary Time","Green","green"],"2027-01-13":["Wednesday of week 1 in Ordinary Time — or Saint Hilary","Ordinary Time","Green","green"],"2027-01-14":["Thursday of week 1 in Ordinary Time","Ordinary Time","Green","green"],"2027-01-15":["Friday of week 1 in Ordinary Time","Ordinary Time","Green","green"],"2027-01-16":["Saturday of week 1 in Ordinary Time","Ordinary Time","Green","green"],"2027-01-17":["2nd Sunday in Ordinary Time","Ordinary Time","Green","green"],"2027-01-18":["Monday of week 2 in Ordinary Time","Ordinary Time","Green","green"],"2027-01-19":["Tuesday of week 2 in Ordinary Time — or Saints Fabian and Sebastian","Ordinary Time","Green","green"],"2027-01-20":["Blessed Cyprian Michael Iwene Tansi, Priest — Feast","Ordinary Time","White","white"],"2027-01-21":["Saint Agnes, Virgin, Martyr","Ordinary Time","Red","red"],"2027-01-22":["Friday of week 2 in Ordinary Time — or Saint Vincent","Ordinary Time","Green","green"],"2027-01-23":["Saturday of week 2 in Ordinary Time","Ordinary Time","Green","green"],"2027-01-24":["3rd Sunday in Ordinary Time — Sunday of the Word of God","Ordinary Time","Green","green"],"2027-01-25":["The Conversion of Saint Paul, Apostle — Feast","Ordinary Time","White","white"],"2027-01-26":["Saints Timothy and Titus, Bishops","Ordinary Time","White","white"],"2027-01-27":["Wednesday of week 3 in Ordinary Time","Ordinary Time","Green","green"],"2027-01-28":["Saint Thomas Aquinas, Priest, Doctor","Ordinary Time","White","white"],"2027-01-29":["Friday of week 3 in Ordinary Time","Ordinary Time","Green","green"],"2027-01-30":["Saturday of week 3 in Ordinary Time — or Saturday memorial of the Blessed Virgin Mary","Ordinary Time","Green","green"],"2027-01-31":["4th Sunday in Ordinary Time","Ordinary Time","Green","green"]};
+
+function getTodayLagos() {
+    return new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Africa/Lagos",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit"
+    }).format(new Date());
+}
+
+function formatCalendarDate(dateKey) {
+    return new Date(dateKey + "T12:00:00").toLocaleDateString("en-GB", {
+        weekday: "long",
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+    });
+}
+
+function openCalendarInfo(dateKey) {
+    if (!calendarModal) return;
+
+    const data = calendarCelebrations[dateKey] || [
+        "Daily celebration",
+        "Liturgical information not yet listed",
+        "Green",
+        "green"
+    ];
+
+    calendarInfoDate.textContent = formatCalendarDate(dateKey);
+    calendarInfoCelebration.textContent = data[0];
+    calendarInfoSeason.textContent = data[1];
+    calendarInfoColor.textContent = data[2];
+
+    if (calendarColorSwatch) {
+        calendarColorSwatch.className = "liturgical-color-swatch " + data[3];
+    }
+
+    if (calendarMassLink) {
+        calendarMassLink.href = "mass.html?date=" + dateKey;
+    }
+
+    calendarModal.classList.add("is-open");
+    calendarModal.setAttribute("aria-hidden", "false");
+}
+
+function closeCalendarInfo() {
+    if (!calendarModal) return;
+    calendarModal.classList.remove("is-open");
+    calendarModal.setAttribute("aria-hidden", "true");
+}
+
+if (calendarModalCancel) {
+    calendarModalCancel.addEventListener("click", closeCalendarInfo);
+}
+
+if (calendarModalClose) {
+    calendarModalClose.addEventListener("click", closeCalendarInfo);
+}
+
+if (calendarModal) {
+    calendarModal.addEventListener("click", function(event) {
+        if (
+            event.target === calendarModal ||
+            event.target.classList.contains("calendar-modal-backdrop")
+        ) {
+            closeCalendarInfo();
+        }
+    });
+}
 
 if (calendarGrid) {
 
-    const year = 2026;
-    const month = 11;
+    let displayYear = 2026;
+    let displayMonth = 11;
 
-    const firstDay =
-        new Date(year, month, 1).getDay();
-
-    const daysInMonth =
-        new Date(year, month + 1, 0).getDate();
-
-
-    const dayNames = [
-        "SUN",
-        "MON",
-        "TUE",
-        "WED",
-        "THU",
-        "FRI",
-        "SAT"
+    const monthNames = [
+        "January", "February", "March", "April",
+        "May", "June", "July", "August",
+        "September", "October", "November", "December"
     ];
 
+    function renderCalendar() {
 
-    /* DAY HEADINGS */
+        calendarGrid.innerHTML = "";
 
-    dayNames.forEach(function(day) {
+        const firstDay = new Date(displayYear, displayMonth, 1).getDay();
+        const daysInMonth = new Date(displayYear, displayMonth + 1, 0).getDate();
 
-        const heading =
-            document.createElement("div");
+        [
+            "SUN", "MON", "TUE", "WED",
+            "THU", "FRI", "SAT"
+        ].forEach(function(day) {
 
-        heading.className =
-            "calendar-day-name";
+            const heading = document.createElement("div");
+            heading.className = "calendar-day-name";
+            heading.textContent = day;
+            calendarGrid.appendChild(heading);
 
-        heading.textContent =
-            day;
+        });
 
-        calendarGrid.appendChild(heading);
+        for (let i = 0; i < firstDay; i++) {
+            const emptyDay = document.createElement("div");
+            emptyDay.className = "calendar-day empty";
+            calendarGrid.appendChild(emptyDay);
+        }
 
-    });
+        const today = getTodayLagos();
 
+        for (let day = 1; day <= daysInMonth; day++) {
 
-    /* EMPTY DAYS */
+            const dateLink = document.createElement("a");
 
-    for (
-        let i = 0;
-        i < firstDay;
-        i++
-    ) {
+            const monthNumber = String(displayMonth + 1).padStart(2, "0");
+            const dayNumber = String(day).padStart(2, "0");
+            const dateKey =
+                displayYear + "-" +
+                monthNumber + "-" +
+                dayNumber;
 
-        const emptyDay =
-            document.createElement("div");
+            const data = calendarCelebrations[dateKey];
 
-        emptyDay.className =
-            "calendar-day empty";
+            dateLink.href = "mass.html?date=" + dateKey;
+            dateLink.className = "calendar-day";
 
-        calendarGrid.appendChild(emptyDay);
+            if (data) {
+                dateLink.classList.add("color-" + data[3]);
+            }
 
-    }
+            if (
+                displayYear === 2026 &&
+                displayMonth === 11 &&
+                [20, 25, 26, 27, 28].includes(day)
+            ) {
+                dateLink.classList.add("feast");
+            }
 
+            if (dateKey === today) {
+                dateLink.classList.add("today");
+            }
 
-    /* CALENDAR DATES */
+            const date = new Date(displayYear, displayMonth, day);
 
-    for (
-        let day = 1;
-        day <= daysInMonth;
-        day++
-    ) {
-
-        const dateLink =
-            document.createElement("a");
-
-        const dayNumber =
-            String(day).padStart(2, "0");
-
-
-        dateLink.href =
-            "mass.html?date=2026-12-" +
-            dayNumber;
-
-        dateLink.className =
-            "calendar-day";
-if (
-    day === 20 ||
-    day === 25 ||
-    day === 26 ||
-    day === 27 ||
-    day === 28
-) {
-    dateLink.classList.add("feast");
-}
-const today = new Date();
-
-if (
-    today.getFullYear() === year &&
-    today.getMonth() === month &&
-    today.getDate() === day
-) {
-    dateLink.classList.add("today");
-}
-
-
-        const date =
-            new Date(year, month, day);
-
-
-        dateLink.innerHTML =
-            "<span>" +
-            day +
-            "</span>" +
-
-            "<small>" +
-            date.toLocaleDateString(
+            const weekday = date.toLocaleDateString(
                 "en-GB",
-                {
-                    weekday: "long"
-                }
-            ) +
-            "</small>";
+                { weekday: "long" }
+            );
 
+            const celebration = data ? data[0] : "";
 
-        calendarGrid.appendChild(
-            dateLink
-        );
+            dateLink.innerHTML =
+                "<span>" + day + "</span>" +
+                "<small class=\"calendar-weekday-text\">" +
+                weekday +
+                "</small>" +
+                "<small class=\"calendar-celebration\">" +
+                celebration +
+                "</small>";
 
+            dateLink.addEventListener("click", function(event) {
+                event.preventDefault();
+                openCalendarInfo(dateKey);
+            });
+
+            calendarGrid.appendChild(dateLink);
+        }
+
+        if (calendarHeading) {
+            calendarHeading.textContent =
+                monthNames[displayMonth] +
+                " " +
+                displayYear;
+        }
     }
 
+    if (prevBtn) {
+        prevBtn.addEventListener("click", function() {
+            displayMonth--;
+            if (displayMonth < 0) {
+                displayMonth = 11;
+                displayYear--;
+            }
+            renderCalendar();
+        });
+    }
+
+    if (nextBtn) {
+        nextBtn.addEventListener("click", function() {
+            displayMonth++;
+            if (displayMonth > 11) {
+                displayMonth = 0;
+                displayYear++;
+            }
+            renderCalendar();
+        });
+    }
+
+    renderCalendar();
+
+    const todayKey = getTodayLagos();
+
+    if (calendarCelebrations[todayKey]) {
+        openCalendarInfo(todayKey);
+    }
 }
+
+
 /* =========================================
    DAILY REFLECTIONS
 ========================================= */
