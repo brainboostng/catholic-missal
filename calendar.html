@@ -221,6 +221,92 @@
 
 
 <script src="script.js?v=20261218-2"></script>
+<script>
+/* Mobile-safe calendar fallback */
+(function () {
+    var grid = document.getElementById("calendarGrid");
+    var heading = document.querySelector(".calendar-heading h2");
+    var prev = document.getElementById("prevMonth");
+    var next = document.getElementById("nextMonth");
+
+    if (!grid) return;
+
+    function renderFallback() {
+        if (grid.children.length > 0) return;
+
+        var year = 2026;
+        var month = 11;
+
+        function draw() {
+            grid.innerHTML = "";
+
+            var names = ["SUN","MON","TUE","WED","THU","FRI","SAT"];
+            for (var i = 0; i < names.length; i++) {
+                var h = document.createElement("div");
+                h.className = "calendar-day-name";
+                h.textContent = names[i];
+                grid.appendChild(h);
+            }
+
+            var first = new Date(year, month, 1).getDay();
+            var total = new Date(year, month + 1, 0).getDate();
+
+            for (var e = 0; e < first; e++) {
+                var empty = document.createElement("div");
+                empty.className = "calendar-day empty";
+                grid.appendChild(empty);
+            }
+
+            for (var day = 1; day <= total; day++) {
+                var cell = document.createElement("a");
+                var mm = String(month + 1).padStart(2, "0");
+                var dd = String(day).padStart(2, "0");
+                var key = year + "-" + mm + "-" + dd;
+
+                cell.className = "calendar-day";
+                cell.href = "mass.html?date=" + key;
+
+                var date = new Date(year, month, day);
+                var weekday = date.toLocaleDateString("en-GB", {weekday:"long"});
+
+                cell.innerHTML =
+                    "<span>" + day + "</span>" +
+                    "<small>" + weekday + "</small>";
+
+                grid.appendChild(cell);
+            }
+
+            if (heading) {
+                var months = ["January","February","March","April","May","June",
+                              "July","August","September","October","November","December"];
+                heading.textContent = months[month] + " " + year;
+            }
+        }
+
+        if (prev) {
+            prev.addEventListener("click", function () {
+                month--;
+                if (month < 0) { month = 11; year--; }
+                draw();
+            });
+        }
+
+        if (next) {
+            next.addEventListener("click", function () {
+                month++;
+                if (month > 11) { month = 0; year++; }
+                draw();
+            });
+        }
+
+        draw();
+    }
+
+    if (grid.children.length === 0) {
+        renderFallback();
+    }
+})();
+</script>
 
 </body>
 
