@@ -1576,3 +1576,31 @@ body.calendar-page .header nav a[href="calendar.html"]::after {
         margin-bottom: 3px !important;
     }
 }
+
+
+/* Real gold star used by the calendar for today's date */
+.current-date-star {
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 0 4px 0 !important;
+    color: #d5a84b !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-size: 16px !important;
+    line-height: 1 !important;
+}
+
+.calendar-day.today::before {
+    display: none !important;
+    content: none !important;
+}
+
+@media (max-width: 700px) {
+    .current-date-star {
+        font-size: 13px !important;
+        margin-bottom: 3px !important;
+    }
+}
