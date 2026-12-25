@@ -1023,6 +1023,9 @@ if (calendarGrid) {
             const celebration = data ? data[0] : "";
 
             dateLink.innerHTML =
+                (dateKey === today
+                    ? "<span class=\"current-date-star\">★</span>"
+                    : "") +
                 "<span>" + day + "</span>" +
                 "<small class=\"calendar-weekday-text\">" +
                 weekday +
@@ -1167,3 +1170,5 @@ if (reflectionText) {
         "Take a moment today to listen to God's Word, reflect on His presence, and consider how you can live your faith with greater love.";
 
 }
+
+/* FINAL CURRENT-DATE STAR: use a real element instead of a pseudo-element */
